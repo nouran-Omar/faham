@@ -1,0 +1,741 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R 55 0 R 57 0 R 59 0 R 61 0 R 63 0 R 65 0 R 67 0 R] /Count 32 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 548 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Database Systems) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A database is an organized collection of related data.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 1 of 32) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 592 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Relations) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A relation contains tuples and attributes. Each tuple represents a) Tj ET
+BT /F1 13 Tf 53 580 Td (record.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 2 of 32) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 541 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Primary Keys) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A primary key uniquely identifies a row in a table.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 3 of 32) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 530 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Candidate Keys) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A candidate key is a minimal superkey.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 4 of 32) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 541 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Foreign Keys) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A foreign key references a key in another relation.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 5 of 32) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 558 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Data Redundancy) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Repeated data can cause update, insertion and deletion anomalies.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 6 of 32) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 598 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Normalization) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Normalization organizes relations to reduce redundancy and update) Tj ET
+BT /F1 13 Tf 53 580 Td (anomalies.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 7 of 32) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 619 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (First Normal Form \(1NF\)) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Each attribute holds one value from its defined domain. Repeating groups) Tj ET
+BT /F1 13 Tf 53 580 Td (are removed.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 8 of 32) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 563 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Atomic Values) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (An atomic value is a single value in the defined domain of an attribute.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 9 of 32) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 566 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Repeating Groups) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Repeated values can be represented by separate rows or a related table.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 10 of 32) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 615 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Functional Dependencies) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A functional dependency X -> Y means that each value of X determines a) Tj ET
+BT /F1 13 Tf 53 580 Td (value of Y.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 11 of 32) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 542 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Composite Keys) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A composite key contains more than one attribute.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 12 of 32) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 618 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Partial Dependencies) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A partial dependency occurs when a non-key attribute depends on part of) Tj ET
+BT /F1 13 Tf 53 580 Td (a candidate key.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 13 of 32) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 629 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Third Normal Form \(3NF\)) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (For every non-trivial functional dependency X -> A, X is a superkey or A) Tj ET
+BT /F1 13 Tf 53 580 Td (is a prime attribute.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 14 of 32) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 635 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Second Normal Form \(2NF\)) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A relation is in 2NF when it is in 1NF and no non-key attribute depends) Tj ET
+BT /F1 13 Tf 53 580 Td (on part of a candidate key.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 15 of 32) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 36 0 R >>
+endobj
+36 0 obj
+<< /Length 629 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Transitive Dependencies) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A transitive dependency can occur when a non-key attribute depends on) Tj ET
+BT /F1 13 Tf 53 580 Td (another non-key attribute.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 16 of 32) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 38 0 R >>
+endobj
+38 0 obj
+<< /Length 573 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Boyce-Codd Normal Form) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (For each non-trivial functional dependency X -> Y, X must be a superkey.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 17 of 32) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 40 0 R >>
+endobj
+40 0 obj
+<< /Length 547 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Decomposition) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Decomposition splits a relation into smaller relations.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 18 of 32) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 42 0 R >>
+endobj
+42 0 obj
+<< /Length 630 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Lossless Decomposition) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A lossless decomposition can reconstruct the original relation by) Tj ET
+BT /F1 13 Tf 53 580 Td (joining the resulting relations.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 19 of 32) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 44 0 R >>
+endobj
+44 0 obj
+<< /Length 628 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Dependency Preservation) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A dependency-preserving decomposition allows dependencies to be checked) Tj ET
+BT /F1 13 Tf 53 580 Td (without joining tables.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 20 of 32) Tj ET
+endstream
+endobj
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 46 0 R >>
+endobj
+46 0 obj
+<< /Length 541 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Relationships) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A foreign key connects records in related tables.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 21 of 32) Tj ET
+endstream
+endobj
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 48 0 R >>
+endobj
+48 0 obj
+<< /Length 550 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (One-to-Many) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (One parent record can be associated with many child records.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 22 of 32) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 50 0 R >>
+endobj
+50 0 obj
+<< /Length 550 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Many-to-Many) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A junction table can represent a many-to-many relationship.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 23 of 32) Tj ET
+endstream
+endobj
+51 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 52 0 R >>
+endobj
+52 0 obj
+<< /Length 567 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Enrollment Example) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (An enrollment table may use StudentID and CourseID as a composite key.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 24 of 32) Tj ET
+endstream
+endobj
+53 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 54 0 R >>
+endobj
+54 0 obj
+<< /Length 601 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Update Anomaly) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (An update anomaly occurs when the same fact must be changed in multiple) Tj ET
+BT /F1 13 Tf 53 580 Td (rows.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 25 of 32) Tj ET
+endstream
+endobj
+55 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 56 0 R >>
+endobj
+56 0 obj
+<< /Length 566 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Insertion Anomaly) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (An insertion anomaly occurs when a fact cannot be added independently.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 26 of 32) Tj ET
+endstream
+endobj
+57 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 58 0 R >>
+endobj
+58 0 obj
+<< /Length 603 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Deletion Anomaly) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A deletion anomaly occurs when removing a row also removes an unrelated) Tj ET
+BT /F1 13 Tf 53 580 Td (fact.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 27 of 32) Tj ET
+endstream
+endobj
+59 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 60 0 R >>
+endobj
+60 0 obj
+<< /Length 528 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Keys Review) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A candidate key is a minimal superkey.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 28 of 32) Tj ET
+endstream
+endobj
+61 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 62 0 R >>
+endobj
+62 0 obj
+<< /Length 564 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Dependencies Review) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (A functional dependency describes a constraint between attributes.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 29 of 32) Tj ET
+endstream
+endobj
+63 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 64 0 R >>
+endobj
+64 0 obj
+<< /Length 564 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Normalization Review) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Normalization uses dependencies to guide the design of relations.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 30 of 32) Tj ET
+endstream
+endobj
+65 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 66 0 R >>
+endobj
+66 0 obj
+<< /Length 553 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Practice Questions) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Identify candidate keys before checking the normal form.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 31 of 32) Tj ET
+endstream
+endobj
+67 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 68 0 R >>
+endobj
+68 0 obj
+<< /Length 537 >>
+stream
+0.97 0.97 1 rg 0 730 612 62 re f
+0.2 0.23 0.96 rg
+BT /F2 12 Tf 42 755 Td (DATABASE SYSTEMS  /  LECTURE 04) Tj ET
+0.08 0.09 0.15 rg
+BT /F2 23 Tf 42 680 Td (Summary) Tj ET
+0.95 0.94 1 rg 40 523 532 105 re f
+0.08 0.09 0.15 rg
+BT /F1 13 Tf 53 599 Td (Review 1NF, 2NF and 3NF using small table examples.) Tj ET
+BT /F2 15 Tf 42 480 Td (Study notes) Tj ET
+BT /F1 12 Tf 42 455 Td (Identify keys and dependencies in a small table.) Tj ET
+0.88 0.88 0.94 RG 42 420 m 570 420 l S
+BT /F1 10 Tf 42 35 Td (Fahem sample lecture  /  Page 32 of 32) Tj ET
+endstream
+endobj
+xref
+0 69
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000331 00000 n 
+0000000401 00000 n 
+0000000476 00000 n 
+0000000612 00000 n 
+0000001210 00000 n 
+0000001346 00000 n 
+0000001988 00000 n 
+0000002125 00000 n 
+0000002717 00000 n 
+0000002855 00000 n 
+0000003436 00000 n 
+0000003574 00000 n 
+0000004166 00000 n 
+0000004304 00000 n 
+0000004913 00000 n 
+0000005051 00000 n 
+0000005700 00000 n 
+0000005838 00000 n 
+0000006508 00000 n 
+0000006646 00000 n 
+0000007260 00000 n 
+0000007398 00000 n 
+0000008015 00000 n 
+0000008153 00000 n 
+0000008819 00000 n 
+0000008957 00000 n 
+0000009550 00000 n 
+0000009688 00000 n 
+0000010357 00000 n 
+0000010495 00000 n 
+0000011175 00000 n 
+0000011313 00000 n 
+0000011999 00000 n 
+0000012137 00000 n 
+0000012817 00000 n 
+0000012955 00000 n 
+0000013579 00000 n 
+0000013717 00000 n 
+0000014315 00000 n 
+0000014453 00000 n 
+0000015134 00000 n 
+0000015272 00000 n 
+0000015951 00000 n 
+0000016089 00000 n 
+0000016681 00000 n 
+0000016819 00000 n 
+0000017420 00000 n 
+0000017558 00000 n 
+0000018159 00000 n 
+0000018297 00000 n 
+0000018915 00000 n 
+0000019053 00000 n 
+0000019705 00000 n 
+0000019843 00000 n 
+0000020460 00000 n 
+0000020598 00000 n 
+0000021252 00000 n 
+0000021390 00000 n 
+0000021969 00000 n 
+0000022107 00000 n 
+0000022722 00000 n 
+0000022860 00000 n 
+0000023475 00000 n 
+0000023613 00000 n 
+0000024217 00000 n 
+0000024355 00000 n 
+trailer
+<< /Size 69 /Root 1 0 R >>
+startxref
+24943
+%%EOF

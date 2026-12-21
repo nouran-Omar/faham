@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+pgvector
+pypdf
+python-multipart
+httpx
+scikit-learn
+joblib
+pytest

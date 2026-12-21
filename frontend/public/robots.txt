@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /workspace/
+Disallow: /quiz/
+Disallow: /profile
+Disallow: /settings
