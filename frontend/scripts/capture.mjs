@@ -67,6 +67,12 @@ try {
   await page.goto(base+'/',{waitUntil:'networkidle'})
   await page.getByRole('heading',{name:/المحاضرة كتير/}).waitFor()
   await shot('07-home',true)
+  await page.goto(base+'/tips',{waitUntil:'networkidle'})
+  await page.getByRole('heading',{name:'نصايح مذاكرة عملية'}).waitFor()
+  await shot('08-study-tips',true)
+  await page.goto(base+'/guide',{waitUntil:'networkidle'})
+  await page.getByRole('heading',{name:'دليل فاهم والـAPI'}).waitFor()
+  await shot('09-project-guide',true)
   await context.close()
   const images = await Promise.all(['01-upload','02-dashboard','03-workspace','04-quiz'].map(async name =>
     'data:image/png;base64,'+(await readFile(join(shots,name+'.png'))).toString('base64')))

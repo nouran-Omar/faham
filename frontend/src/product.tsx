@@ -388,3 +388,63 @@ export function AuthPreview({ register }: { register: boolean }) {
       <button className="secondary-button" onClick={() => go('/profile')}>{t('تفضيلات المساحة','Study preferences')}</button></div>
   </div>
 }
+
+export function StudyTips() {
+  const { t, go } = useProduct()
+  const tips = [
+    [t('ابدئي بسؤال من الذاكرة','Start with a question from memory'),t('قبل ما تعيدي قراءة الصفحة، اقفليها وحاولي تكتبي الفكرة الأساسية أو تحلي سؤال. بعد كده افتحي المصدر وشوفي إيه اللي نسيتيه.','Before rereading a page, close it and try to write the main idea or answer a question. Then check the source and see what you missed.')],
+    [t('وزّعي المراجعة على أيام','Spread review over days'),t('بدل جلسة طويلة واحدة، ارجعي للمعلومة في جلسات قصيرة متباعدة. اختاري مواعيد تناسب وقتك وطبيعة المادة، وماتعتبريش أي جدول ضمان للنتيجة.','Instead of one long session, revisit material in short sessions spaced over time. Choose intervals that fit your schedule and subject; no schedule guarantees a result.')],
+    [t('اشرحي الفكرة بكلامك','Explain the idea in your own words'),t('بعد ما تقري المفهوم، حاولي تشرحيه كأنك بتفهميه لصاحبتك. لو وقفتي عند نقطة، سجلي السؤال وارجعي للمحاضرة.','After reading a concept, explain it as if teaching a friend. If you get stuck, note the question and return to the lecture.')],
+    [t('اخلطي بين الفهم والتدريب','Mix understanding with practice'),t('الفهم الأولي مهم، وبعده استخدمي أسئلة قصيرة أو مسائل. راجعي سبب الإجابة الصح والغلط بدل ما تركزي على الدرجة بس.','Initial understanding matters; then use short questions or problems. Review why answers were right or wrong instead of focusing only on the score.')],
+    [t('حوّلي المحاضرة لخطة صغيرة','Turn the lecture into a small plan'),t('قسّمي الملف لموضوعات أو صفحات، واختاري هدفًا واضحًا لكل جلسة: مفهوم واحد، مثالين، أو خمس أسئلة.','Break the file into topics or pages and set one clear goal per session: one concept, two examples or five questions.')],
+    [t('خدي راحة لما تركيزك يقل','Take a break when focus drops'),t('بعد جلسة مركّزة، قومي اتحركي أو اشربي مية وخدي راحة قصيرة. طول الجلسة المناسب بيختلف من شخص للتاني.','After a focused session, move around, drink water and take a short break. The right session length varies by person.')],
+  ]
+  return <div className="view-stack public-article"><PageTitle eyebrow="STUDY BETTER" title={t('نصايح مذاكرة عملية','Practical study tips')}
+    subtitle={t('أفكار بسيطة تساعدك تخططي، تتدرّبي، وتراجعي من غير ضغط زيادة.','Simple ideas to help you plan, practise and review without adding extra pressure.')}/>
+    <div className="tips-grid">{tips.map(([title,body],i)=><article className="tip-card panel" key={title}>
+      <span className="tip-number">{String(i+1).padStart(2,'0')}</span><h2>{title}</h2><p>{body}</p>
+      {i===0 && <button className="text-button" onClick={() => go('/dashboard')}>{t('جربي كويز من محاضرتك','Try a lecture quiz')} <ArrowLeft size={15}/></button>}
+    </article>)}</div>
+    <section className="home-bottom panel"><div><span className="home-bottom-icon"><Brain size={22}/></span><div>
+      <strong>{t('الفكرة مش إنك تذاكري طول الوقت','The goal is not to study all the time')}</strong>
+      <p>{t('اعملي جلسة صغيرة ليها هدف، اختبري نفسك، وخلي وقت للراحة والنوم.','Set a small goal, test yourself and leave room for breaks and sleep.')}</p></div></div>
+    </section>
+    <p className="source-note">{t('مصادر للقراءة: ','Further reading: ')}
+      <a href="https://www.nature.com/articles/s44159-022-00089-1" target="_blank" rel="noreferrer">{t('المراجعة المتباعدة والاسترجاع من الذاكرة','Spacing and retrieval practice')}</a> ·
+      <a href="https://www.aft.org/ae/fall2013/dunlosky" target="_blank" rel="noreferrer">{t('استراتيجيات تعلّم فعّالة','Effective learning strategies')}</a>
+    </p>
+  </div>
+}
+
+export function ProjectGuide() {
+  const { t, go } = useProduct()
+  const endpoints = [
+    ['GET','/health',t('حالة خدمة الـAPI','API service health')],
+    ['POST','/spaces',t('إنشاء مساحة مذاكرة','Create a study space')],
+    ['GET','/spaces/{id}/dashboard',t('بيانات لوحة التحكم والمراجعة','Dashboard and review data')],
+    ['POST','/spaces/{id}/lectures',t('رفع PDF واستخراج صفحاته','Upload a PDF and extract its pages')],
+    ['POST','/spaces/{id}/lectures/{lecture_id}/questions',t('سؤال مرتبط بمقاطع المحاضرة','Question grounded in lecture passages')],
+    ['POST','/spaces/{id}/lectures/{lecture_id}/quizzes',t('إنشاء كويز من المحاضرة','Create a lecture quiz')],
+    ['POST','/spaces/{id}/quizzes/{quiz_id}/answers',t('إرسال إجابة وتسجيل مراجعة','Submit an answer and record a review')],
+  ]
+  return <div className="view-stack public-article"><PageTitle eyebrow="PROJECT DOCUMENTATION" title={t('دليل فاهم والـAPI','Fahem project and API guide')}
+    subtitle={t('نظرة سريعة على طريقة الشغل، المسارات المتاحة، وحدود النسخة الحالية.','A quick overview of how it works, available routes and current limitations.')}/>
+    <section className="guide-callout panel"><BookOpen size={24}/><div><h2>{t('ابدئي من هنا','Start here')}</h2>
+      <p>{t('الواجهة بتكلم FastAPI من خلال /api. الـAPI بيقرأ PDF نصي، يقسم النص مع الاحتفاظ بأرقام الصفحات، يسترجع المقاطع الأقرب للسؤال، ويسجل إجابات الكويز للمراجعة.','The frontend calls FastAPI through /api. The API reads text PDFs, chunks text while keeping page numbers, retrieves passages related to a question, and records quiz answers for review.')}</p></div>
+      <button className="secondary-button" onClick={() => go('/tips')}>{t('نصايح المذاكرة','Study tips')} <ArrowLeft size={15}/></button></section>
+    <section className="panel api-docs-card"><div><h2>{t('مسارات الـAPI الأساسية','Core API endpoints')}</h2>
+      <p>{t('افتحي Swagger عشان تشوفي أنواع الطلبات والحقول والاستجابات الفعلية.','Open Swagger to inspect request types, fields and live responses.')}</p></div>
+      <a className="primary-button" href="/api/docs" target="_blank" rel="noreferrer">{t('افتحي توثيق Swagger','Open Swagger docs')} <ArrowLeft size={15}/></a>
+      <div className="endpoint-table"><div className="endpoint-head"><span>METHOD</span><span>PATH</span><span>{t('الغرض','PURPOSE')}</span></div>
+        {endpoints.map(([method,path,description])=><div className="endpoint-row" key={method+path}><b className={'method method-'+method.toLowerCase()}>{method}</b><code>{path}</code><span>{description}</span></div>)}</div>
+    </section>
+    <div className="guide-columns"><section className="panel guide-note"><h2>{t('حدود مهمة','Important limits')}</h2><ul>
+      <li>{t('المساحات مرتبطة بمعرّف متصفح، مش بحساب موثّق.','Spaces are tied to a browser ID, not an authenticated account.')}</li>
+      <li>{t('تسجيل الدخول وGoogle وواجهة الإدارة غير مفعّلين.','Login, Google and admin features are not enabled.')}</li>
+      <li>{t('OCR للـPDF الممسوح ضوئيًا مش متوفر.','OCR for scanned PDFs is not available.')}</li>
+      <li>{t('الموديل الافتراضي لتذكّر الصفحات تقدير أولي، مش ضمان للنسيان.','The default page-recall model is an early estimate, not a guarantee.')}</li>
+    </ul></section><section className="panel guide-note"><h2>{t('المعمارية باختصار','Architecture at a glance')}</h2><p>React + TypeScript → FastAPI → Services and repositories → SQLite locally / PostgreSQL + pgvector when configured.</p>
+      <p>{t('الاسترجاع الافتراضي خفيف وتجريبي. multilingual-e5 وOllama اختيارات تشغيل منفصلة وتحتاج إعدادها على الخادم.','Default retrieval is lightweight and experimental. multilingual-e5 and Ollama are optional providers that need server configuration.')}</p>
+      <a className="text-button" href="https://github.com/nouran-Omar/faham" target="_blank" rel="noreferrer">GitHub repository <ArrowLeft size={15}/></a></section></div>
+  </div>
+}

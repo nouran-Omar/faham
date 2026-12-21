@@ -13,7 +13,7 @@ import './style.css'
 import { api, ApiError, readPreference, writePreference } from './api'
 import { Brand, LoadingPanel, ProductContext } from './components'
 import type { DashboardData, Language, Lecture, Space } from './data'
-import { AuthPreview, Dashboard, Glossary, HomePage, Library, Profile, QuizPage, ReviewPage, Study } from './product'
+import { AuthPreview, Dashboard, Glossary, HomePage, Library, Profile, ProjectGuide, QuizPage, ReviewPage, Study, StudyTips } from './product'
 
 const currentPath = () => window.location.pathname + window.location.search
 class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
@@ -63,7 +63,7 @@ function App() {
   }, [loadData])
   useEffect(() => {
     const route = path.split('?')[0]
-    if (route==='/' || route==='/login' || route==='/register') return
+    if (['/','/login','/register','/guide','/tips'].includes(route)) return
     void bootstrap()
   }, [bootstrap,path])
   useEffect(() => {
@@ -155,6 +155,8 @@ function App() {
   let content: ReactNode
   if (pathname==='/login' || pathname==='/register') content = <AuthPreview register={pathname==='/register'}/>
   else if (pathname==='/') content = <HomePage/>
+  else if (pathname==='/guide') content = <ProjectGuide/>
+  else if (pathname==='/tips') content = <StudyTips/>
   else if (loading) content = <LoadingPanel/>
   else if (!connected) content = <div className="connection-state"><h1>{t('الخادم غير متاح','Server unavailable')}</h1>
     <p>{t('شغّلي خادم فاهم أو جرّبي الاتصال تاني.','Start the Fahem API or retry the connection.')}</p>
@@ -168,11 +170,13 @@ function App() {
   else if (parts[0]==='quiz' && parts[1]) content = <QuizPage key={parts[1]} id={parts[1]} quick={params.get('quick')==='1'}/>
   else content = <div className="connection-state"><h1>{t('الصفحة مش موجودة','Page not found')}</h1>
     <button className="primary-button" onClick={() => go('/')}>{t('ارجعي للوحة','Back to dashboard')}</button></div>
-  if (pathname==='/' || pathname==='/login' || pathname==='/register') {
+  if (['/','/login','/register','/guide','/tips'].includes(pathname)) {
     return <ProductContext.Provider value={value}><div className="public-shell" dir={lang==='ar'?'rtl':'ltr'}>
       <header className="public-header"><button className="brand-button" onClick={() => go('/')}><Brand/></button>
         <nav className="public-nav" aria-label={t('التنقل العام','Public navigation')}>
           <button className={pathname==='/'?'active':''} onClick={() => go('/')}>{t('الرئيسية','Home')}</button>
+          <button className={pathname==='/tips'?'active':''} onClick={() => go('/tips')}>{t('نصايح مذاكرة','Study tips')}</button>
+          <button className={pathname==='/guide'?'active':''} onClick={() => go('/guide')}>{t('التوثيق','Documentation')}</button>
           <button className={pathname==='/login'?'active':''} onClick={() => go('/login')}>{t('دخول','Log in')}</button>
           <button className={'public-register '+(pathname==='/register'?'active':'')} onClick={() => go('/register')}>{t('حساب جديد','Create account')}</button>
         </nav>
@@ -180,7 +184,10 @@ function App() {
           <button className={lang==='en'?'active':''} onClick={() => changeLanguage('en')}>EN</button></div>
       </header>
       <main className="public-content"><div className="route-enter" key={path}>{content}</div></main>
-      <footer className="public-footer"><span>فاهم | Fahem</span><span>{t('مساعد مذاكرة عربي وإنجليزي','Bilingual study assistant')}</span></footer>
+      <footer className="public-footer"><span>فاهم | Fahem · {t('مساعد مذاكرة عربي وإنجليزي','Bilingual study assistant')}</span>
+        <nav aria-label={t('روابط التذييل','Footer links')}><button onClick={() => go('/guide')}>{t('التوثيق','Docs')}</button>
+          <button onClick={() => go('/tips')}>{t('نصايح المذاكرة','Study tips')}</button><button onClick={() => go('/dashboard')}>{t('مساحة المذاكرة','Study space')}</button></nav>
+      </footer>
     </div></ProductContext.Provider>
   }
   return <ProductContext.Provider value={value}><div className="app-shell" dir={lang==='ar'?'rtl':'ltr'}>
@@ -210,7 +217,9 @@ function App() {
         {connected && !['/','/login','/register'].includes(pathname) && <div className="workspace-note">
           <span/>{t('مساحة تجريبية بدون تسجيل دخول','Study space without sign-in')}</div>}
         {content}
-      </div></div>
+      </div><footer className="workspace-footer"><span>فاهم | Fahem</span><nav><button onClick={() => go('/')}>{t('الرئيسية','Home')}</button>
+        <button onClick={() => go('/tips')}>{t('نصايح المذاكرة','Study tips')}</button><button onClick={() => go('/guide')}>{t('التوثيق','Documentation')}</button>
+        <a href="/api/docs" target="_blank" rel="noreferrer">API</a></nav></footer></div>
     </main>
     {menu && <button className="close-menu" aria-label="Close menu" onClick={() => setMenu(false)}><X size={18}/></button>}
     {toast && <div className="toast" role="status">{toast}</div>}
