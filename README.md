@@ -44,7 +44,7 @@ npm run dev --prefix frontend
 The API defaults to SQLite and a local extractive answer provider. To use multilingual-e5, install `backend/requirements-e5.txt` and set `EMBEDDING_PROVIDER=e5` before starting the API. E5 downloads its model on first use. For generated answers, configure the Ollama adapter as described in [architecture](docs/architecture.md).
 
 ```powershell
-& backend/.venv/Scripts/python.exe -m pytest backend/tests -q
+& backend/.venv/Scripts/python.exe -m pytest backend/tests ml/tests -q
 npm run build --prefix frontend
 ```
 

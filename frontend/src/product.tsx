@@ -24,6 +24,9 @@ export function HomePage() {
           <button className="primary-button" onClick={() => go(connected?'/upload':'/dashboard')}><Sparkles size={18}/>{t('ابدئي تجربة فاهم','Try Fahem')} <ArrowLeft size={16}/></button>
           <button className="secondary-button" onClick={() => go('/dashboard')}><LayoutDashboard size={17}/>{t('افتحي مساحة المذاكرة','Open study space')}</button>
         </div>
+        <div className="home-account-links"><span>{t('عندك حساب أو عايزة تعرفي شاشة التسجيل؟','Looking for account screens?')}</span>
+          <button className="text-button" onClick={() => go('/login')}>{t('تسجيل الدخول','Log in')}</button><span>·</span>
+          <button className="text-button" onClick={() => go('/register')}>{t('حساب جديد','Create account')}</button></div>
         {!connected && <small className="home-api-note">{t('صفحة التعريف متاحة. شغّلي الـAPI عشان تستخدمي مساحة المذاكرة.','The home page is ready. Start the API to use your study space.')}</small>}
       </div>
       <div className="home-visual" aria-label={t('محاضرة تتحول إلى إجابة ومراجعة','A lecture becomes an answer and review')}>
