@@ -35,10 +35,10 @@ try {
   const context = await browser.newContext({viewport:{width:1440,height:700},deviceScaleFactor:1})
   await context.addInitScript(id => localStorage.setItem('fahem-space-id',id),space.id)
   const page = await context.newPage()
-  async function shot(name) {
+  async function shot(name, fullPage = false) {
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(350)
-    await page.screenshot({path:join(shots,name+'.png'),animations:'disabled'})
+    await page.screenshot({path:join(shots,name+'.png'),animations:'disabled',fullPage})
   }
   await page.goto(base+'/upload',{waitUntil:'networkidle'})
   await page.getByRole('heading',{name:'مكتبة المحاضرات'}).waitFor()
@@ -66,7 +66,7 @@ try {
   await shot('06-register-preview')
   await page.goto(base+'/',{waitUntil:'networkidle'})
   await page.getByRole('heading',{name:/المحاضرة كتير/}).waitFor()
-  await shot('07-home')
+  await shot('07-home',true)
   await context.close()
   const images = await Promise.all(['01-upload','02-dashboard','03-workspace','04-quiz'].map(async name =>
     'data:image/png;base64,'+(await readFile(join(shots,name+'.png'))).toString('base64')))

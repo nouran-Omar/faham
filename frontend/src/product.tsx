@@ -15,6 +15,20 @@ export function HomePage() {
     { icon: <Brain size={20}/>, title: t('اسألي وافهمي','Ask and understand'), text: t('اسألي بالعربي أو بالإنجليزي وخدي إجابة مرتبطة بصفحة من محاضرتك.','Ask in Arabic or English and get an answer linked to a lecture page.') },
     { icon: <Zap size={20}/>, title: t('اتدرّبي وراجعي','Practice and review'), text: t('حلي أسئلة قصيرة وشوفي إيه محتاج مراجعة بعدين.','Try short quizzes and see what may need another review.') },
   ]
+  const features = [
+    { icon: <FileText size={21}/>, title: t('محاضراتك في مكتبة واحدة','A library for your lectures'), text: t('ارفعي ملف PDF وارجعي له من مكتبة المحاضرات. كل ملف بيظهر بعدد صفحاته واسمه، وتقدري تفتحيه مباشرة في مساحة المذاكرة.','Upload a PDF and return to it from your lecture library. Each file shows its name and page count, and opens directly in the study workspace.') },
+    { icon: <CircleHelp size={21}/>, title: t('سؤال من قلب المحاضرة','Questions grounded in your lecture'), text: t('فاهم يسترجع المقاطع الأقرب لسؤالك من نص الملف، ويعرض رقم الصفحة عشان توصلي للمصدر وتراجعي الإجابة بنفسك.','Fahem retrieves the passages closest to your question and shows page references so you can check the source yourself.') },
+    { icon: <ListChecks size={21}/>, title: t('كويزات للتدريب','Quizzes for practice'), text: t('حوّلي صفحات المحاضرة لأسئلة قصيرة. بعد كل اختيار بتشوفي الإجابة والتفسير والصفحة المرتبطة بالسؤال.','Turn lecture pages into short practice questions. After each choice, see the answer, explanation and source page.') },
+    { icon: <Bookmark size={21}/>, title: t('صفحات محفوظة','Saved pages'), text: t('علّمي الصفحات اللي عايزة ترجعي لها، وخلي نقاط المراجعة المهمة قريبة من إيدك.','Bookmark the pages you want to revisit and keep useful review points close at hand.') },
+    { icon: <Layers3 size={21}/>, title: t('خريطة مذاكرتك','A map of your study progress'), text: t('خريطة الصفحات بتعرض حالة المراجعة: صفحات لسه ما اتراجعتش، وصفحات محتاجة تركيز أكتر بعد إجابات الكويز.','The page map shows review activity: pages you have not reviewed yet and pages that may need another look after quiz answers.') },
+    { icon: <TrendingUp size={21}/>, title: t('تقدير مبدئي للتذكّر','An early recall estimate'), text: t('المنحنى الحالي تقدير مبدئي من سجل الإجابات. لما يبقى فيه بيانات مراجعة كفاية، ينفع تدريب موديل واختباره على بيانات منفصلة.','The current curve is an early estimate from answer history. With enough review records, a model can be trained and evaluated on separate data.') },
+  ]
+  const faqs = [
+    { q: t('فاهم بيقرأ ملفاتي الممسوحة ضوئيًا؟','Can Fahem read scanned PDFs?'), a: t('النسخة الحالية بتحتاج PDF فيه نص قابل للاستخراج. الصور الممسوحة ضوئيًا محتاجة OCR، وده مش مضاف حاليًا.','This version needs selectable text in the PDF. Scanned images require OCR, which is not included yet.') },
+    { q: t('هل كل إجابة مضمونة؟','Is every answer guaranteed?'), a: t('لأ. رقم الصفحة بيوضح مصدر النص اللي اتجاب، لكنه مش ضمان إن كل صياغة صحيحة. راجعي الصفحة الأصلية خصوصًا قبل الامتحانات.','No. The page reference points to retrieved text, but does not guarantee every answer is correct. Check the original page, especially before exams.') },
+    { q: t('هل حسابي هيشتغل على أكتر من جهاز؟','Will my account work across devices?'), a: t('لسه مفيش حسابات حقيقية في النسخة دي. مساحة المذاكرة بتتخزن بمعرّف في المتصفح الحالي، فمش متزامنة بين الأجهزة.','Real accounts are not available yet. The study space is stored with an ID in the current browser, so it does not sync across devices.') },
+    { q: t('هل تسجيل الدخول وجوجل جاهزين؟','Are sign-in and Google login ready?'), a: t('شاشتا الدخول والتسجيل معاينة للتصميم حاليًا. تسجيل الحساب أو ربط Google مش متاحين لحد ما يتجهز نظام حسابات حقيقي.','Login and registration screens are design previews. Account creation and Google sign-in are not available until an account system is in place.') },
+  ]
   return <div className="home-page">
     <section className="home-hero panel">
       <div className="home-copy"><div className="eyebrow"><i/> FAHEM · STUDY SMARTER</div>
@@ -46,6 +60,34 @@ export function HomePage() {
     <section className="home-bottom panel"><div><span className="home-bottom-icon"><Layers3 size={22}/></span><div><strong>{t('مصادر واضحة لكل إجابة','Sources attached to each answer')}</strong>
       <p>{t('لما تلاقي النص، افتحي رقم الصفحة وراجعيه في الـPDF.','When a passage is found, open its page and check it in the PDF.')}</p></div></div>
       <button className="secondary-button" onClick={() => go('/upload')}>{t('جرّبي بمحاضرة نموذجية','Try the sample lecture')} <ArrowLeft size={16}/></button>
+    </section>
+    <section className="home-about">
+      <div className="home-section-title"><div><div className="eyebrow"><i/> WHAT FAHEM DOES</div>
+        <h2>{t('مش مجرد تلخيص — مساحة مذاكرة من محاضرتك','More than a summary — a study space built around your lecture')}</h2></div></div>
+      <p className="home-lead">{t('فاهم مشروع مساعد مذاكرة للجامعة بيرتب المحاضرات ويساعدك تذاكريها: ارفعي PDF، اسألي سؤال، ارجعي لمصدر الإجابة، وبعدها اختبري نفسك وراجعي الصفحات اللي محتاجة تركيز.','Fahem is a university study assistant that organises lectures and helps you study them: upload a PDF, ask a question, check its source, then quiz yourself and revisit pages that need attention.')}</p>
+      <div className="home-feature-grid">{features.map(feature => <article className="home-feature panel" key={feature.title}>
+        <span className="home-step-icon">{feature.icon}</span><h3>{feature.title}</h3><p>{feature.text}</p>
+      </article>)}</div>
+    </section>
+    <section className="home-explainer panel">
+      <div className="home-explainer-heading"><div className="eyebrow"><i/> FROM PDF TO PRACTICE</div>
+        <h2>{t('رحلة المحاضرة جوّه فاهم','A lecture’s journey through Fahem')}</h2>
+        <p>{t('كل خطوة معمولة عشان تربط المذاكرة بالمادة اللي عندك، وتسيبلك مساحة تراجعي المصدر بنفسك.','Each step keeps your study session connected to your material and lets you verify the source yourself.')}</p></div>
+      <div className="home-flow">{[
+        [t('١ · رفع الملف','1 · Upload'),t('اختاري محاضرة PDF من جهازك.','Choose a lecture PDF from your device.')],
+        [t('٢ · تجهيز الصفحات','2 · Prepare pages'),t('النظام يستخرج النص ويحفظ رقم الصفحة مع كل مقطع.','Text is extracted while keeping each passage linked to its page.')],
+        [t('٣ · البحث عن المصدر','3 · Find a source'),t('وقت السؤال، يسترجع النظام المقاطع القريبة من سؤالك.','When you ask, the system retrieves passages related to your question.')],
+        [t('٤ · فهم ومراجعة','4 · Understand and review'),t('اقرئي الإجابة، افتحي المصدر، وبعدها جربي كويز قصير.','Read the answer, open the source, then try a short quiz.')],
+      ].map(([title,copy],i)=><article className="home-flow-step" key={title}><span>{String(i+1).padStart(2,'0')}</span><div><h3>{title}</h3><p>{copy}</p></div></article>)}</div>
+    </section>
+    <section className="home-faq"><div className="home-section-title"><div><div className="eyebrow"><i/> GOOD TO KNOW</div>
+      <h2>{t('أسئلة قبل ما تبدأي','A few things to know')}</h2></div></div>
+      <div className="home-faq-grid">{faqs.map(item=><article className="home-faq-item panel" key={item.q}><h3>{item.q}</h3><p>{item.a}</p></article>)}</div>
+    </section>
+    <section className="home-final-cta panel"><span className="home-step-icon"><Sparkles size={23}/></span><div>
+      <h2>{t('جاهزة ترتبي مذاكرتك؟','Ready to organise your study session?')}</h2>
+      <p>{t('ابدئي بمحاضرة تجريبية واتعرفي على طريقة فاهم في ربط السؤال بالمصدر.','Start with a sample lecture and see how Fahem connects a question to its source.')}</p></div>
+      <button className="primary-button" onClick={() => go('/dashboard')}>{t('ابدئي التجربة','Start exploring')} <ArrowLeft size={16}/></button>
     </section>
   </div>
 }
