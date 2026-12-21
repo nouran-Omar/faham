@@ -4,6 +4,8 @@
 
 The React application uses same-origin `/api` requests. Vite proxies them to FastAPI during development. Netlify can rewrite them to a separately hosted API. The Compose frontend routes them to the backend service.
 
+The public routes `/`, `/login` and `/register` use a standalone page shell and do not start the study API. Login and registration are visual previews only. The dashboard and study routes use the current browser's stored study-space ID; this is not a user identity and does not provide per-account data isolation.
+
 FastAPI routes call services and repositories. Repositories use SQLAlchemy with SQLite for local development or PostgreSQL with pgvector for vector search. A study space stores its name, locale and bookmarks. The browser retains the space ID.
 
 The current study spaces have no account authentication. IDs organize data and do not establish identity. The application is a limited prototype and should use non-personal demonstration data.

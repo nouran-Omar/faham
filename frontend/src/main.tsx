@@ -61,7 +61,11 @@ function App() {
     } catch { setConnected(false) }
     finally { setLoading(false) }
   }, [loadData])
-  useEffect(() => {void bootstrap()}, [bootstrap])
+  useEffect(() => {
+    const route = path.split('?')[0]
+    if (route==='/' || route==='/login' || route==='/register') return
+    void bootstrap()
+  }, [bootstrap,path])
   useEffect(() => {
     const onPop = () => {setPath(currentPath()); setMenu(false); setTransitioning(false)}
     window.addEventListener('popstate',onPop)
@@ -164,6 +168,21 @@ function App() {
   else if (parts[0]==='quiz' && parts[1]) content = <QuizPage key={parts[1]} id={parts[1]} quick={params.get('quick')==='1'}/>
   else content = <div className="connection-state"><h1>{t('الصفحة مش موجودة','Page not found')}</h1>
     <button className="primary-button" onClick={() => go('/')}>{t('ارجعي للوحة','Back to dashboard')}</button></div>
+  if (pathname==='/' || pathname==='/login' || pathname==='/register') {
+    return <ProductContext.Provider value={value}><div className="public-shell" dir={lang==='ar'?'rtl':'ltr'}>
+      <header className="public-header"><button className="brand-button" onClick={() => go('/')}><Brand/></button>
+        <nav className="public-nav" aria-label={t('التنقل العام','Public navigation')}>
+          <button className={pathname==='/'?'active':''} onClick={() => go('/')}>{t('الرئيسية','Home')}</button>
+          <button className={pathname==='/login'?'active':''} onClick={() => go('/login')}>{t('دخول','Log in')}</button>
+          <button className={'public-register '+(pathname==='/register'?'active':'')} onClick={() => go('/register')}>{t('حساب جديد','Create account')}</button>
+        </nav>
+        <div className="language-pill" dir="ltr"><button className={lang==='ar'?'active':''} onClick={() => changeLanguage('ar')}>العربية</button>
+          <button className={lang==='en'?'active':''} onClick={() => changeLanguage('en')}>EN</button></div>
+      </header>
+      <main className="public-content"><div className="route-enter" key={path}>{content}</div></main>
+      <footer className="public-footer"><span>فاهم | Fahem</span><span>{t('مساعد مذاكرة عربي وإنجليزي','Bilingual study assistant')}</span></footer>
+    </div></ProductContext.Provider>
+  }
   return <ProductContext.Provider value={value}><div className="app-shell" dir={lang==='ar'?'rtl':'ltr'}>
     {menu && <button className="menu-scrim" aria-label="Close menu" onClick={() => setMenu(false)}/>}
     <aside className={'sidebar '+(menu?'open':'')}>
