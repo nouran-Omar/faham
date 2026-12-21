@@ -233,18 +233,17 @@ h1 { font-size: clamp(28px,2.7vw,41px); font-weight: 700; line-height: 1.35; let
 .lecture-card > span:nth-child(2) { flex: 1; min-width: 0; }
 .lecture-card strong { overflow-wrap: anywhere; }
 .lecture-icon { width: 44px; height: 44px; border-radius: 13px; color: #3933c1; background: var(--lavender); border: 1px solid #d8d4ff; }
-.workspace-split { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; direction: ltr; align-items: stretch; }
+.workspace-split { display: grid; grid-template-columns: 1.2fr .8fr; gap: 15px; direction: ltr; align-items: stretch; }
 .workspace-split > * { min-width: 0; }
 [dir="rtl"] .workspace-split > * { direction: rtl; }
 .viewer-panel, .chat-panel { overflow: hidden; }
 .viewer-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 6px; background: #faf9fd; border-bottom: 1px solid var(--border); padding: 8px 10px; }
 .toolbar-group { gap: 5px; color: var(--muted); font-size: 11px; font-weight: 600; white-space: nowrap; }
 .paper-area { height: 500px; overflow: auto; background: #e9e7f2; padding: 10px; }
+.pdf-frame { display: block; width: 100%; height: 100%; min-height: 480px; border: 0; border-radius: 2px; background: white; }
 .paper-measure { width: 100%; min-height: 100%; }
 .pdf-sheet { position: relative; width: max-content; margin: 0 auto; background: white; box-shadow: 0 2px 8px #14162525; }
 .pdf-sheet canvas { display: block; }
-.pdf-sheet .textLayer { position: absolute; inset: 0; overflow: hidden; }
-.textLayer .citation-hit { background: #ffdb4280; border-radius: 2px; }
 .page-strip { display: flex; gap: 4px; overflow: auto; padding: 8px 10px; background: #faf9fd; border-top: 1px solid var(--border); }
 .page-strip button, .tone-tabs button { border: 1px solid #d7d4e8; background: #f3f1ff; color: #514e79; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 4px 8px; }
 .page-strip .selected, .tone-tabs .active { background: var(--blue); border-color: #242bbb; color: white; }

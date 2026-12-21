@@ -49,8 +49,8 @@ def label(text, x, y, size=12, bold=False):
 
 def build():
     objects = ["<< /Type /Catalog /Pages 2 0 R >>", "",
-               "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
-               "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>"]
+               "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+               "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>"]
     refs = []
     for i, (title, body) in enumerate(chapters):
         page_id = 5 + i * 2
@@ -83,4 +83,4 @@ def build():
 if __name__ == "__main__":
     destination = Path(__file__).resolve().parents[1] / "public" / "sample-lecture.pdf"
     destination.write_bytes(build())
-    print(destination)
+    print(f"Generated sample lecture PDF ({destination.stat().st_size} bytes).")

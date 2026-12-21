@@ -47,7 +47,7 @@ try {
   await page.getByRole('heading',{name:/ليلى/}).waitFor()
   await shot('02-dashboard')
   await page.goto(base+'/workspace/'+lecture.id+'?page=14',{waitUntil:'networkidle'})
-  await page.locator('.pdf-sheet canvas').waitFor()
+  await page.locator('.pdf-frame').waitFor()
   await page.getByRole('textbox',{name:'السؤال'}).fill('What is Third Normal Form 3NF?')
   await page.getByRole('button',{name:'إرسال'}).click()
   await page.getByText('مقتطف من المحاضرة').waitFor()

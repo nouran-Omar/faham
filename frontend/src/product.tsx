@@ -217,12 +217,11 @@ export function Study({ id, initialPage }: { id: string; initialPage: number }) 
   const { t, lang, space, lectures, startQuiz, bookmark, notify } = useProduct()
   const lecture = lectures.find(l => l.id===id)
   const [page, setPage] = useState(initialPage)
-  const [highlight, setHighlight] = useState('')
   const [tone, setTone] = useState<Tone>('simple')
   const [input, setInput] = useState('')
   const [messages, setMessages] = useState<Message[]>([])
   const [busy, setBusy] = useState(false)
-  useEffect(() => {setPage(initialPage); setHighlight('')}, [initialPage,id])
+  useEffect(() => {setPage(initialPage)}, [initialPage,id])
   if (!lecture || !space) return <EmptyState icon={<CircleHelp size={24}/>} title={t('المحاضرة مش موجودة','Lecture not found')} text={t('افتحيها من المكتبة.','Open it from the library.')}/>
   const currentPage = Math.max(1,Math.min(page,lecture.pages.length))
   const saved = space.bookmarks.some(b => b.lecture_id===id && b.page===currentPage)
@@ -243,7 +242,7 @@ export function Study({ id, initialPage }: { id: string; initialPage: number }) 
         {saved?t('محفوظة','Saved'):t('احفظي الصفحة','Save page')}</button>}/>
     <div className="workspace-split">
       <Suspense fallback={<LoadingPanel/>}><Viewer url={api.fileUrl(space.id,id)} page={currentPage} total={lecture.pages.length}
-        setPage={p => {setPage(p); setHighlight('')}} highlight={highlight}/></Suspense>
+        setPage={setPage}/></Suspense>
       <section className="chat-panel">
         <CardHeading icon={<Sparkles size={20}/>} title={t('مساعد المذاكرة','Study assistant')}
           subtitle={t('إجابات مرتبطة بنص المحاضرة','Answers linked to lecture text')}/>
@@ -254,7 +253,7 @@ export function Study({ id, initialPage }: { id: string; initialPage: number }) 
             text={t('اختاري مفهوم وهنعرض النص المرتبط بيه ورقم الصفحة.','Ask about a concept to find related passages and page numbers.')}/>}
           {messages.map((m,i) => <div key={i} className={'message '+m.role}><small>{m.role==='user'?t('إنتِ','You'):'Fahem'}</small>
             <p dir="auto">{m.text}</p>{m.mode==='extractive' && <small>{t('مقتطف من المحاضرة','Lecture excerpt')}</small>}
-            {m.sources?.map((source,j) => <button className="source-badge" key={j} onClick={() => {setPage(source.page); setHighlight(source.text)}}>
+            {m.sources?.map((source,j) => <button className="source-badge" key={j} onClick={() => setPage(source.page)}>
               {t('صـ','p.')} {source.page} <ArrowUpLeft size={13}/></button>)}
             {!!m.sources?.length && <button className="text-button" onClick={() => void startQuiz(id,m.sources![0].page)}><ListChecks size={14}/> {t('حوّلي لكويز','Make a quiz')}</button>}
           </div>)}

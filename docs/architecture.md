@@ -2,7 +2,7 @@
 
 ## Runtime
 
-The React application uses same-origin `/api` requests. Vite proxies them to FastAPI during development. Netlify can rewrite them to a separately hosted API. The Compose frontend routes them to the backend service.
+The React application uses same-origin `/api` requests. Vite proxies them to FastAPI during development. Netlify can rewrite them to a separately hosted API. The Compose frontend routes them to the backend service. PDF pages are rendered by the browser's built-in PDF viewer, with Fahem page controls around it; citation buttons navigate directly to the cited page.
 
 The public routes `/`, `/tips`, `/guide`, `/login` and `/register` use a standalone page shell and do not start the study API. The project guide links to FastAPI's Swagger page at `/api/docs`. Login and registration are visual previews only. The dashboard and study routes use the current browser's stored study-space ID; this is not a user identity and does not provide per-account data isolation.
 
